@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cartinha Digital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Crie sua Cartinha de Férias!</h1>
+
+        <!-- Área de escrita -->
+        <div class="escrita" id="area-escrita">
+            <h2>Escreva seu relato</h2>
+            <input type="text" id="nome" placeholder="Digite seu nome">
+            <textarea id="relato" placeholder="Escreva seu relato de férias..."></textarea>
+            <div class="botoes">
+                <button id="limpar">Limpar</button>
+                <button id="enviar">Enviar</button>
+            </div>
+        </div>
+
+        <!-- Área da cartinha -->
+        <div class="carta" id="area-carta" style="display: none;">
+            <h2>Sua Cartinha</h2>
+            <p id="mensagem"></p>
+            <p id="assinatura"></p>
+            <button id="editar">Editar</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
